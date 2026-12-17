@@ -51,6 +51,7 @@ ranby
 rozsa
 scarn
 sharc
+shide
 spahr
 talya
 tourn
