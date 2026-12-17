@@ -11,6 +11,7 @@ darmo
 daryl
 fayol
 frady
+galya
 garat
 garut
 gracy
