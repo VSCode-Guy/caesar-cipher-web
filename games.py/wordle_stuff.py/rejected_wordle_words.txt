@@ -9,6 +9,7 @@ cowie
 cubot
 darmo
 daryl
+fayol
 frady
 garat
 garut
