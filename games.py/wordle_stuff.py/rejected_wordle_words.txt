@@ -36,6 +36,7 @@ narth
 nolie
 onlie
 otras
+palya
 parth
 rahon
 ranby
