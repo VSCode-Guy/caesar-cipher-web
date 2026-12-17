@@ -9,6 +9,7 @@ cowie
 cubot
 darmo
 daryl
+dayal
 fayol
 frady
 galya
