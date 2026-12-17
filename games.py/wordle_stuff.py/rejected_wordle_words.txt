@@ -47,6 +47,7 @@ rozsa
 scarn
 sharc
 spahr
+talya
 tourn
 tuloy
 warth
