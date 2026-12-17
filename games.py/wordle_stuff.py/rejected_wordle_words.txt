@@ -47,4 +47,5 @@ spahr
 tourn
 tuloy
 warth
+yalda
 yount
