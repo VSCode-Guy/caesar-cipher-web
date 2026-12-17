@@ -8,6 +8,7 @@ conly
 cowie
 cubot
 darmo
+daryl
 frady
 garat
 garut
